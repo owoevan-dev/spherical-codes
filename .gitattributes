@@ -1,0 +1,6 @@
+# Keep the certified coordinate bytes identical across operating systems.
+coordinates/*.txt -text
+*.md text eol=lf
+*.py text eol=lf
+*.json text eol=lf
+.gitattributes text eol=lf

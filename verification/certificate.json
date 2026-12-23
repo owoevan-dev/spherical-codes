@@ -1,0 +1,16 @@
+{
+  "sha256": "dc9d043ffc6d6cefd713ed529af2d5667be827915b40da3bd8f5cd5e1a9feed2",
+  "dimension": 12,
+  "points": 842,
+  "pairs": 354061,
+  "pair_one_based": [
+    7,
+    10
+  ],
+  "max_cosine_lower_inclusive": "0.500828143870254773759356236258275303367307623977084432814295",
+  "max_cosine_upper_exclusive": "0.500828143870254773759356236258275303367307623977084432814296",
+  "ceiling_12": "0.500828143871",
+  "ceiling_15": "0.500828143870255",
+  "pairs_above_one_half": 10708,
+  "is_kissing_arrangement": false
+}
